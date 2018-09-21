@@ -13,7 +13,6 @@ npm-debug.log
 fabric-shim/.DS_Store
 test/.DS_Store
 // ignore vscode config
-.vscode
 // ignore webstorm config
 .idea
 yarn.lock
@@ -21,3 +20,5 @@ yarn.lock
 **/typescript/*.js
 **/typescript/*.js.map
 fabric*.tgz
+config.bat
+node_modules
